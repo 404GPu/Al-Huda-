@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nur - Islamic Companion",
+  "description": "A comprehensive Islamic application featuring prayer times, Quran explorer, AI-powered Islamic scholar, Tasbih counter, and daily inspirations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
