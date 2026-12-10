@@ -25,10 +25,11 @@ jobs:
           gradle-version: 8.7
 
       - name: Build debug APK
+        working-directory: "alhuda-apk (2)"
         run: gradle assembleDebug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: Nur-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: "alhuda-apk (2)/app/build/outputs/apk/debug/*.apk"
