@@ -1,0 +1,10 @@
+{
+  "name": "Al-huda",
+  "description": "A comprehensive Islamic application featuring prayer times, Quran explorer, AI-powered Islamic scholar, Tasbih counter, daily inspirations, and daily authentic Hadeeth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
