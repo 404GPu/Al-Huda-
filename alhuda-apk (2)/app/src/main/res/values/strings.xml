@@ -1,6 +1,0 @@
-<resources>
-    <string name="app_name">Nur</string>
-    <string name="error_title">Connection problem</string>
-    <string name="error_message">Couldn\'t load the page. Check your connection and try again.</string>
-    <string name="retry">Retry</string>
-</resources>
